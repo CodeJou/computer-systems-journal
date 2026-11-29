@@ -9,7 +9,7 @@ Device: Lenovo ThinkPad X1 Carbon (6th Generation)
 | Component | Specification |
 | --- | --- |
 | Processor | Intel Core i7-8650U |
-| Memory | 16 GB RAM |
+| Memory | 16 GB [RAM](../glossary/R.md#ram) |
 | Storage | WD SN720, 256 GB NVMe SSD |
 | Firmware Interface | [UEFI](../glossary/U.md#uefi) |
 
