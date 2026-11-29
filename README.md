@@ -21,3 +21,6 @@ through self-study, hands-on projects and technical experiments.
 **6.** Security & Recovery
 
 **7.** Electronics
+
+## Technical Glossary
+[Explore the Technical Glossary](glossary/README.md)
