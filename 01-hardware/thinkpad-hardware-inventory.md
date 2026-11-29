@@ -18,5 +18,5 @@ The ThinkPad was originally running *Windows 11* before the installation of *Arc
 
 ## Key Takeaways
 - Identifying the main hardware components of a computer.
-- Understanding the difference between [hardware](../glossary/H.md#hardware), [firmware](../glossary/F.md#firmware) and software.
+- Understanding the difference between [hardware](../glossary/H.md#hardware), [firmware](../glossary/F.md#firmware) and [software](../glossary/S.md#software).
 - Understanding the importance of hardware specifications when preparing an operating system installation.
