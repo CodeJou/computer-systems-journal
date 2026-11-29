@@ -11,7 +11,7 @@ Device: Lenovo ThinkPad X1 Carbon (6th Generation)
 | Processor | Intel Core i7-8650U |
 | Memory | 16 GB RAM |
 | Storage | WD SN720, 256 GB NVMe SSD |
-| Firmware Interface | UEFI |
+| Firmware Interface | [UEFI](../glossary/U.md#uefi) |
 
 ## Initial System Configuration
 The ThinkPad was originally running *Windows 11* before the installation of *Arch Linux*.
