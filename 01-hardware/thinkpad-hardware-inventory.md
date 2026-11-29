@@ -1,0 +1,22 @@
+# ThinkPad Hardware Inventory
+
+## Learning Objective
+Identify the hardware components of my ThinkPad and understand their technical specifications before installing *Arch Linux*.
+
+## Hardware Overview
+Device: Lenovo ThinkPad X1 Carbon (6th Generation)
+
+| Component | Specification |
+| --- | --- |
+| Processor | Intel Core i7-8650U |
+| Memory | 16 GB RAM |
+| Storage | WD SN720, 256 GB NVMe SSD |
+| Firmware Interface | UEFI |
+
+## Initial System Configuration
+The ThinkPad was originally running *Windows 11* before the installation of *Arch Linux*.
+
+## Key Takeaways
+- Identifying the main hardware components of a computer.
+- Understanding the difference between hardware, firmware and software.
+- Understanding the importance of hardware specifications when preparing an operating system installation.
