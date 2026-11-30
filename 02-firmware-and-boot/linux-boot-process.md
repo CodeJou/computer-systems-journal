@@ -2,11 +2,11 @@
 
 ## Learning Objective
 
-Understand the Linux boot process from hardware initialization to user login and explore how the components of my encrypted *Arch Linux* system interact during setup.
+Understand the Linux boot process from hardware initialization to user login and explore how the components of my encrypted *Arch Linux* system interact during startup.
 
 ## Understanding the Linux Boot Process
 
-The following flowchart illustrates the boot process of my Arch Linux system, from power in to user login.
+The following flowchart illustrates the boot process of my Arch Linux system, from power on to user login.
 
 ```mermaid
 flowchart TD
@@ -43,6 +43,39 @@ class D,E kernel
 class F,G storage
 class H,I system
 ```
+
+<sub>*side note: My understanding of Mermaid is still very limited. Maybe someday I will create the most spectacular diagrams. We will see*</sub>
+
+## Understanding Encrypted Boot
+
+In my Arch Linux system, the root file system is protected by LUKS2 encryption. During startup, the initramfs provides the tools required to unlock the encrypted volume.
+Once the correct passphrase is entered, the Btrfs root file system can be mounted, allowing the boot process to continue.
+
+## Practical Exploration
+
+During the *Arch Linux* installation, I configured system-boot and the initramfs to support my encrypted system. After completing, I successfully unlocked the encrypted volume using my passphrase and booted into my installed Arch Linux system.
+
+
+## Key Takeaways
+
+- Understanding the individual stages of the Linux boot process.
+- Understanding how firmware, the bootloader, the kernel and initramfs interact.
+- Understanding the role of initramfs in an encrypted Linux system.
+- Visualizing technical processes using Mermaid flowcharts.
+- Identifying technical problems through systematic troubleshooting.
+
+### Sources
+
+<sub>ArchWiki - Arch Boot Process</sub>
+<sub>[ArchWiki - ARch Boot Process HERE](https://wiki.archlinux.org/title/Arch_boot_process)</sub>
+
+<sub>ArchWiki - mkinitcpio</sub>
+<sub>[ArchWiki - mkinitcpio HERE](https://wiki.archlinux.org/title/Mkinitcpio)</sub>
+
+<sub>Mermaid Documentation - Flowcharts</sub>
+<sub>[Mermaid Documentation - Flowcharts HERE](https://mermaid.js.org/synthax/flowchart.html)</sub>
+
+
 
 
 
