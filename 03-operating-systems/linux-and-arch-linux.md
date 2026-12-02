@@ -17,7 +17,7 @@ Its fundamental characteristics include:
 - A rolling release model.
 - Package management with pacman.
 
-The rolling release model provides continuous software updates without requiring regular upgrades to a new major version of the operating system.
+The [rolling release model](../glossary/entries/R.md#rolling-release-model) provides continuous software updates without requiring regular upgrades to a new major version of the operating system.
 
 ## Practical Exloration
 
