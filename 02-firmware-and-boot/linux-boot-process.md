@@ -48,8 +48,8 @@ class H,I system
 
 ## Understanding Encrypted Boot
 
-In my Arch Linux system, the root file system is protected by LUKS2 encryption. During startup, the initramfs provides the tools required to unlock the encrypted volume.
-Once the correct [passphrase](../glossary/P.md#passphrase) is entered, the Btrfs root file system can be mounted, allowing the boot process to continue.
+In my Arch Linux system, the root file system is protected by [LUKS2](../glossary/L.md#luks2) encryption. During startup, the [initramfs](../glossary/I.md#initramfs) provides the tools required to unlock the encrypted volume.
+Once the correct [passphrase](../glossary/P.md#passphrase) is entered, the [Btrfs](../glossary/B.md#btrfs) root file system can be mounted, allowing the boot process to continue.
 
 ## Practical Exploration
 
