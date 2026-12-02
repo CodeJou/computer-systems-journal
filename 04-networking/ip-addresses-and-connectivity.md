@@ -7,7 +7,7 @@ Understand the purpose of IP addresses, distinguish between IPv4 and IPv6, and l
 ## Understanding IP Addresses
 
 IP stands for Internet Protocol. It defines rules for addressing and transmitting data packets across networks.
-An IP address is a numerical address assigned to a network interface. It allows data packets to be directed towards their intended destination.
+An [IP address](../glossary/entries/I.md#ip-address) is a numerical address assigned to a network interface. It allows data packets to be directed towards their intended destination.
 Similar to a postal address, an IP address helps data reach the correct recipient.
 There are two main versions of the Internet Protocol:
 
