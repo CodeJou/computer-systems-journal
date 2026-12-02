@@ -2,7 +2,7 @@
 
 ## Learning Objective
 
-Understand the fundamental purpose of file systems and explore the features of [Btrfs](../glossary/entries/B.md#btrfs), particulary subvolumes, snapshots and data compression.
+Understand the fundamental purpose of file systems and explore the features of [Btrfs](../glossary/entries/B.md#btrfs), particulary [subvolumes](../glossary/entries/S.md'subvolume), [snapshots](../glossary/S.md#snapshots) and data compression.
 
 ## Understanding File Systems
 
@@ -17,7 +17,7 @@ Examples of file systems include NTFS, FAT32, ext4 and Btrfs.
 
 ## Understanding Btrfs
 
-Btrfs **(B-tree File System)** is a modern file system for Linux based on the Copy-on-Write principle.
+Btrfs **(B-tree File System)** is a modern file system for Linux based on the [Copy-on-Write](../glossary/entries/C.md#copy-on-write) principle.
 Copy-on-Write means that modified data is written to a new storage location instead of directly overwriting the original data.
 The main features of Btrfs include:
 - Subvolumes: Logically separated areas within a file system.
