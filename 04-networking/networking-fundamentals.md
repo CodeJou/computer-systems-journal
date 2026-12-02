@@ -6,7 +6,7 @@ Understand the basic principles of computer networks and distinguish between wir
 
 ## Understanding Computer Network
 
-A computer network connects devices, allowing them to exchange data and share resources. Networks enable communication between computers, servers and other devices.
+A computer network connects devices, allowing them to exchange data and share resources. [Networks](../glossary/entries/N.md#network) enable communication between computers, servers and other devices.
 
 ## LAN, WLAN & Internet
 
