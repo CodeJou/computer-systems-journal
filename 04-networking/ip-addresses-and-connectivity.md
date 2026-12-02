@@ -2,7 +2,7 @@
 
 ## Learning Objective
 
-Understand the purpose of IP addresses, distinguish between IPv4 and IPv6, and learn how to test network connectivity.
+Understand the purpose of IP addresses, distinguish between IPv4 and IPv6, and learn how to test [network](../glossary/entries/N.md#network) connectivity.
 
 ## Understanding IP Addresses
 
