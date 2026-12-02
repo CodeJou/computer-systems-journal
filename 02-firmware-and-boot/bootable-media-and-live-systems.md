@@ -7,7 +7,7 @@ Understand how bootable media and live systems work and learn how to prepare and
 ## Bootable Media Fundamentals
 
 Bootable media allow a computer to start a system from an external storage device, such as a USB drive.
-An ISO image contains a representation of a file system and may include the structures required for booting. Simply copying the ISO file to a USB drive is generally not sufficient. A tool such as *Rufus* can be used to create bootable media from an ISO image.
+An ISO image contains a representation of a file system and may include the structures required for booting. Simply copying the [ISO file](../glossary/entries/I.md#ios-file) to a USB drive is generally not sufficient. A tool such as [*Rufus*](../glossary/entries/R.md#rufus) can be used to create bootable media from an ISO image.
 
 ## Understanding Live Systems
 
