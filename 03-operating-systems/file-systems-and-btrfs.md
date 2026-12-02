@@ -2,7 +2,7 @@
 
 ## Learning Objective
 
-Understand the fundamental purpose of file systems and explore the features of [Btrfs](../glossary/entries/B.md#btrfs), particulary [subvolumes](../glossary/entries/S.md#subvolume), [snapshots](../glossary/entries/S.md#snapshots) and data compression.
+Understand the fundamental purpose of file systems and explore the features of [Btrfs](../glossary/entries/B.md#btrfs), particulary [subvolumes](../glossary/entries/S.md#subvolume), [snapshots](../glossary/entries/S.md#snapshot) and data compression.
 
 ## Understanding File Systems
 
