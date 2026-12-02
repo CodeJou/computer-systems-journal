@@ -13,7 +13,7 @@ A partition table contains information about the location, size and type of each
 ## Understanding GPT
 
 GPT stands for **GUID Partition Table**. GUID means **Globally Unique Identifier**.
-GPT is a modern partition table standard and is part of the UEFI specification.
+GPT is a modern partition table standard and is part of the [UEFI](../glossary/entries/U.md#uefi) specification.
 Compared to the older MBR *(Master Boot Record)* partitioning scheme, GPT offers several advantages:
 - Support for larger storage devices.
 - Support for a greater number of partitions.
