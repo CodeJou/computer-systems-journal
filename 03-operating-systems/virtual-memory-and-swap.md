@@ -13,7 +13,7 @@ Swap is a area on a storage device where the operating system can move certain m
 
 ## Practical Exploration
 
-During my Arch Linux installation, I created a 20 GiB swap file within an separate Btrfs subvolume. The configuration supports memory management and is intended to support hibernation in the future.
+During my Arch Linux installation, I created a 20 GiB swap file within an separate [Btrfs](../glossary/entries/B.md#btrfs) [subvolume](../glossary/entries/S.md#subvolume). The configuration supports memory management and is intended to support [hibernation](../glossary/entries/H.md#hibernation) in the future.
 
 ## Key Takeaways
 
