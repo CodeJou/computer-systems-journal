@@ -2,13 +2,13 @@
 
 ## Learning Objective
 
-Understand the basics of network configuration in Linux and learn how wireless network connections can be established and managed using iwd and NetworkManager.
+Understand the basics of [network](../glossary/entries/N.md#network) configuration in Linux and learn how wireless network connections can be established and managed using iwd and NetworkManager.
 
 ## Understanding Linux Network Configuration
 
 A computer requires a network interface to communicate with a network. This interface provides a connection between the operating system and the network.
-The Linux kernel provides support for network hardware through drivers.
-Network management tools allow users to establish connections, configure IP addresses and manage network settings.
+The Linux kernel provides support for network [hardware](../glossary/entries/H.md#hardware) through drivers.
+Network management tools allow users to establish connections, configure [IP addresses](../glossary/entries/I.md#ip-adress) and manage network settings.
 A wireless network interface may be named `wlan0`, although interface names can vary depending on the system.
 
 ## Understanding iwd & NetworkManager
@@ -53,7 +53,7 @@ I identified the wireless network interface, scanned for available networks and 
 
 SSID stands for Service Set Identifier and refers to the name of a wireless network.
 After establishing the connection, I used the `ping` command to test network connectivity.
-For my installed Arch Linux system, I chose NetworkManager because I wanted a convenient way to manage my network connections.
+For my installed Arch Linux system, I chose [NetworkManager](../glossary/entries/N.md#networkmanager) because I wanted a convenient way to manage my network connections.
 This experience helped me understand that Linux provides different tools for configuring and managing network connections.
 
 ## Key Takeaways
