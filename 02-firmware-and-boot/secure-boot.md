@@ -6,12 +6,12 @@ Understand the purpose and functionality of Secure Boot and explore how this sec
 
 ## Security Fundamentals
 
-Security is important even before the operating system starts. Malicious software can interfere with the boot process and compromise the system before the operating system's security mechanisms become activ.
+Security is important even before the operating system starts. Malicious [software](../glossary/entries/S.md#software) can interfere with the boot process and compromise the system before the operating system's security mechanisms become activ.
 
 ## Understanding Secure Boot
 
 Secure Boot is a security feature of UEFI that uses digital signatures to verify boot components before they are executed.
-The [UEFI](../glossary/entries/U.md#uefi) firmware checks these signatures against its databases of trusted and revoked signatures. If a boot component is not authorized, its execution is blocked.
+The [UEFI](../glossary/entries/U.md#uefi) [firmware](../glossary/entries/F.md#firmware) checks these signatures against its databases of trusted and revoked signatures. If a boot component is not authorized, its execution is blocked.
 What I found particularly interesting was that even a legitimate operating system may fail to boot if its bootloader is not trusted by the firmware.
 
 ## Practical Exploration
