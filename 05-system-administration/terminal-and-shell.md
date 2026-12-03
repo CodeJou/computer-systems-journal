@@ -42,9 +42,9 @@ Understanding what a command actually does is particularly important when making
 
 ## Sources
 
-- GNU – Bash Reference Manual: What is a shell?
-  https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html
+<sub>GNU – Bash Reference Manual: What is a shell?</sub>
+<sub>[ HERE ](https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html)</sub>
 
-- Linux Manual Pages – ping(8)
-  https://man7.org/linux/man-pages/man8/ping.8.html
+<sub>Linux Manual Pages – ping(8)</sub>
+<sub>[ HERE ](https://man7.org/linux/man-pages/man8/ping.8.html)</sub>
 
