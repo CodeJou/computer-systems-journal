@@ -2,19 +2,19 @@
 
 ## Learning Objective
 
-Understand how users interact with an operating system through a command-line interface and distinguish between [terminals](../glossary/entries/T.md#terminal), [shells](../glossary/entries/s.md#shell), commands, options and arguments.
+Understand how users interact with an operating system through a command-line interface and distinguish between [terminals](https://github.com/CodeJou/glossary/blob/main/entries/T.md#terminal), [shells](https://github.com/CodeJou/glossary/blob/main/entries/s.md#shell), commands, options and arguments.
 
 ## Understanding Terminals and Shells
 
 A terminal provides a text-based environment in which users can enter commands and read their output.
 A shell is a program that interprets user input, executes built-in commands and launches external programs.
-A [Command-Line Interface (CLI)](../glossary/entries/C.md#cli) allows users to interact with [software](../glossary/entries/S.md#software) through text-based commands.
+A [Command-Line Interface (CLI)](https://github.com/CodeJou/glossary/blob/main/entries/C.md#cli) allows users to interact with [software](https://github.com/CodeJou/glossary/blob/main/entries/S.md#software) through text-based commands.
 Common Linux shells include Bash, Zsh and Fish.
 
 ## Understanding Commands, Options and Arguments
 
 Commands instruct the shell or a program to perform specific tasks.
-Options modify the behaviour of a command, while arguments provide additional information, such as file names, directory paths or [IP addresses](../glossary/entries/I.md#ip-address).
+Options modify the behaviour of a command, while arguments provide additional information, such as file names, directory paths or [IP addresses](https://github.com/CodeJou/glossary/blob/main/entries/I.md#ip-address).
 
 ### Example
 

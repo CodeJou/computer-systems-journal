@@ -23,4 +23,4 @@ through self-study, hands-on projects and technical experiments.
 **7.** Electronics
 
 ## Technical Glossary
-[Explore the Technical Glossary](glossary/README.md)
+[Explore the Technical Glossary](https://github.com/CodeJou/glossary/blob/main/README.md)

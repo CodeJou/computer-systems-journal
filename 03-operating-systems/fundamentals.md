@@ -2,7 +2,7 @@
 
 ## Learning Objective
 
-Understand the fundamental functions of an operating system and explore how [hardware](../glossary/entries/H.md#hardware) and [software](../glossary/entries/S.md#software) interact within a computer system.
+Understand the fundamental functions of an operating system and explore how [hardware](https://github.com/CodeJou/glossary/blob/main/entries/H.md#hardware) and [software](https://github.com/CodeJou/glossary/blob/main/entries/S.md#software) interact within a computer system.
 
 ## Understanding Operating Systems
 

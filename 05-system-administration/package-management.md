@@ -17,17 +17,17 @@ A package may contain:
 - Documentation
 - Metadata
 
-[Software](../glossary/entries/S.md#software) often requires additional programs or libraries to function correctly. These requirements are called dependencies.
+[Software](https://github.com/CodeJou/glossary/blob/main/entries/S.md#software) often requires additional programs or libraries to function correctly. These requirements are called dependencies.
 
 ## Understanding Package Management
 
-A [package manager](../glossary/entries/P.md#package-manager) is a tool used to install, update and remove software packages. It also manages dependencies and keeps track of installed packages.
+A [package manager](https://github.com/CodeJou/glossary/blob/main/entries/P.md#package-manager) is a tool used to install, update and remove software packages. It also manages dependencies and keeps track of installed packages.
 Software packages can be obtained from repositories.
 
 ### Package Management in Arch Linux
 
 Arch Linux uses pacman as its package manager.
-During the initial system installation, [pacstrap](../glossary/entries/P.md#pacstrap) can be used to install packages into the future system's root directory.
+During the initial system installation, [pacstrap](https://github.com/CodeJou/glossary/blob/main/entries/P.md#pacstrap) can be used to install packages into the future system's root directory.
 
 ### Common pacman Operations
 
@@ -46,10 +46,10 @@ These included:
 
 - Linux kernel
 - LTS kernel
-- [NetworkManager](../glossary/entries/N.md#networkmanager)
-- [cryptsetup](../glossary/entries/C.md#cryptsetup)
-- [sudo](../glossary/entries/S.md#sudo)
-- [nano](../glossary/entries/N.md#nano)
+- [NetworkManager](https://github.com/CodeJou/glossary/blob/main/entries/N.md#networkmanager)
+- [cryptsetup](https://github.com/CodeJou/glossary/blob/main/entries/C.md#cryptsetup)
+- [sudo](https://github.com/CodeJou/glossary/blob/main/entries/S.md#sudo)
+- [nano](https://github.com/CodeJou/glossary/blob/main/entries/N.md#nano)
 
 What I find particularly interesting about Arch Linux is the possibility of deciding which components I want to include in my operating system.
 Instead of using a preconfigured system, I am gradually building my own and learning about the purpose of its individual components.

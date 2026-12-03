@@ -13,7 +13,7 @@ A partition table contains information about the location, size and type of each
 ## Understanding GPT
 
 GPT stands for **GUID Partition Table**. GUID means **Globally Unique Identifier**.
-GPT is a modern partition table standard and is part of the [UEFI](../glossary/entries/U.md#uefi) specification.
+GPT is a modern partition table standard and is part of the [UEFI](https://github.com/CodeJou/glossary/blob/main/entries/U.md#uefi) specification.
 Compared to the older MBR *(Master Boot Record)* partitioning scheme, GPT offers several advantages:
 - Support for larger storage devices.
 - Support for a greater number of partitions.
@@ -23,7 +23,7 @@ Compared to the older MBR *(Master Boot Record)* partitioning scheme, GPT offers
 
 ## Practical Exploration
 
-During my Arch Linux installation, I manually created a GPT parttion table on my ThinkPad's [SSD](../glossary/entries/S.md#ssd).
+During my Arch Linux installation, I manually created a GPT parttion table on my ThinkPad's [SSD](https://github.com/CodeJou/glossary/blob/main/entries/S.md#ssd).
 I divided the storage device into two partitions: a 1 GiB EFI System Partition and a second partition for my encrypted Linux system.
 For the first time, I had to decide how my computer's storage space should be organized. This helped me to understand that even the structure of a storage device is part of designing an operating system setup.
 

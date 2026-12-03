@@ -2,11 +2,11 @@
 
 ## Learning Objective
 
-Understanding the role of [UEFI](../glossary/entries/U.md#uefi) in the boot process and explore the [firmware](../glossary/entries/F.md#firmware) settings of my ThinkPad.
+Understanding the role of [UEFI](https://github.com/CodeJou/glossary/blob/main/entries/U.md#uefi) in the boot process and explore the [firmware](https://github.com/CodeJou/glossary/blob/main/entries/F.md#firmware) settings of my ThinkPad.
 
 ## Firmware Fundamentals
 
-Firmware is specialized [software](../glossary/entries/S.md#software) that controls hardware at a fundamental level. System firmware initializes [hardware](../glossary/entries/H.md#hardware) components and prepares the computer for the boot process.
+Firmware is specialized [software](https://github.com/CodeJou/glossary/blob/main/entries/S.md#software) that controls hardware at a fundamental level. System firmware initializes [hardware](https://github.com/CodeJou/glossary/blob/main/entries/H.md#hardware) components and prepares the computer for the boot process.
 
 ## Understanding UEFI
 
@@ -20,7 +20,7 @@ Before installing *Arch Linux*, I accessed the UEFI settings of my ThinkPad.
 During this practical exploration, I examined the boot configuration, checked the Secure Boot status and learned how to select a bootable USB device. *WHOAA, cool!*
 
 I disabled Secure Boot to start the *Arch Linux* live environment successfully.
-What I found particulary interesting was that UEFI firmware is stored on a flash memory chip on the motherboard, independently of the [SSD](../glossary/entries/S.md#ssd) and the installed operating system.
+What I found particulary interesting was that UEFI firmware is stored on a flash memory chip on the motherboard, independently of the [SSD](https://github.com/CodeJou/glossary/blob/main/entries/S.md#ssd) and the installed operating system.
 
 It seems I've only just scratched the surface of how computers really work! I also made a skretch to help me visualize how the system is structured and how its components interact - but I'll spare you my artistic efforts!
 

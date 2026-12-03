@@ -20,7 +20,7 @@ Linux organizes files and directories within a unified tree structure starting a
 
 ## Practical Exploration
 
-During my Arch Linux installation, I mounted [Btrfs](../glossary/entries/B.md#btrfs) [subvolumes](../glossary/entries/S.md#subvolume) at their designated mount points. The directory */mnt* served as the temporary root directory of my future system.
+During my Arch Linux installation, I mounted [Btrfs](https://github.com/CodeJou/glossary/blob/main/entries/B.md#btrfs) [subvolumes](https://github.com/CodeJou/glossary/blob/main/entries/S.md#subvolume) at their designated mount points. The directory */mnt* served as the temporary root directory of my future system.
 
 ## Key Takeaways
 

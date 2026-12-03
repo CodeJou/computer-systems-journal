@@ -14,7 +14,7 @@ These files can be edited using a text editor such as [nano](../glossary/entrie/
 
 ### Hostname
 
-A [hostname](../glossary/entries/H.md#hostname) is a name used to identify a computer.
+A [hostname](https://github.com/CodeJou/glossary/blob/main/entries/H.md#hostname) is a name used to identify a computer.
 Configuration file: `/etc/hostname`
 
 ### Time Zone
@@ -28,11 +28,11 @@ My configuration: `Europe/Berlin`
 Locale settings determine language and regional conventions, such as date formats, number formats and currencies.
 Configuration file: `/etc/locale.conf`
 My configuration: `LANG=de_DE.UTF-8`
-[UTF-8](../glossary/entries/U.md#utf-8) is a character encoding that supports a wide range of characters and writing systems.
+[UTF-8](https://github.com/CodeJou/glossary/blob/main/entries/U.md#utf-8) is a character encoding that supports a wide range of characters and writing systems.
 
 ### Keymap
 
-A [keymap](../glossary/entries/K.md#keymap) determines how keyboard input is interpreted.
+A [keymap](https://github.com/CodeJou/glossary/blob/main/entries/K.md#keymap) determines how keyboard input is interpreted.
 Configuration file: `/etc/vconsole.conf`
 My configuration: `KEYMAP=de-latin1`
 This setting defines the keyboard layout of the Linux virtual console.

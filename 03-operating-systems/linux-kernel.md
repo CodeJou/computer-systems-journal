@@ -6,7 +6,7 @@ Understand the responsibilities of the Linux kernel and explore the differences 
 
 ## Understanding the Linux Kernel
 
-The kernel is the central component of an operating system. It manages system resources and enables communication between [software](../glossary/entries/S.md#software) and [hardware](../glossary/entries/H.md#hardware).
+The kernel is the central component of an operating system. It manages system resources and enables communication between [software](https://github.com/CodeJou/glossary/blob/main/entries/S.md#software) and [hardware](https://github.com/CodeJou/glossary/blob/main/entries/H.md#hardware).
 Its main responsibilities include:
 - Managing the processor and running processes.
 - Managing system memory.

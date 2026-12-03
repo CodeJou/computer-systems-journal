@@ -2,12 +2,12 @@
 
 ## Learning Objective
 
-Understand the purpose of IP addresses, distinguish between IPv4 and IPv6, and learn how to test [network](../glossary/entries/N.md#network) connectivity.
+Understand the purpose of IP addresses, distinguish between IPv4 and IPv6, and learn how to test [network](https://github.com/CodeJou/glossary/blob/main/entries/N.md#network) connectivity.
 
 ## Understanding IP Addresses
 
 IP stands for Internet Protocol. It defines rules for addressing and transmitting data packets across networks.
-An [IP address](../glossary/entries/I.md#ip-address) is a numerical address assigned to a network interface. It allows data packets to be directed towards their intended destination.
+An [IP address](https://github.com/CodeJou/glossary/blob/main/entries/I.md#ip-address) is a numerical address assigned to a network interface. It allows data packets to be directed towards their intended destination.
 Similar to a postal address, an IP address helps data reach the correct recipient.
 There are two main versions of the Internet Protocol:
 

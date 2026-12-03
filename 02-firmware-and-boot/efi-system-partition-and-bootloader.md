@@ -2,12 +2,12 @@
 
 ## Learning Objective
 
-Understand the purpose of the EFI System Partition and the bootloader, and explore how they interact with [UEFI](../glossary/entries/U.md#uefi) to start an operating system.
+Understand the purpose of the EFI System Partition and the bootloader, and explore how they interact with [UEFI](https://github.com/CodeJou/glossary/blob/main/entries/U.md#uefi) to start an operating system.
 
 ## Understanding the EFI System Partition
 
 The EFI System Partition (ESP) is a dedicated partition that stores bootloaders and other files required for the UEFI boot process. 
-On modern systems, the ESP is tipically located on a storage device using [GPT (GUID Partition Table)](../glossary/entries/g.md#gpt) and formatted with the FAT32 file system.
+On modern systems, the ESP is tipically located on a storage device using [GPT (GUID Partition Table)](https://github.com/CodeJou/glossary/blob/main/entries/g.md#gpt) and formatted with the FAT32 file system.
 The UEFI firmware accesses this partition to locate and execute the bootloader.
 
 ## Understanding Bootloaders
