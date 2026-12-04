@@ -2,13 +2,13 @@
 
 ## Learning Objective
 
-Understand how Linux manages users, groups, file ownership and access permissions, and explore how administrative privileges are used to maintain system security.
+Understand how Linux manages [users](https://github.com/CodeJou/glossary/blob/main/entries/U.md#user), [groups](https://github.com/CodeJou/glossary/blob/main/entries/G.md#group), file [ownership](https://github.com/CodeJou/glossary/blob/main/entries/O.md#ownership) and access [permissions](https://github.com/CodeJou/glossary/blob/main/entries/P.md#permissions), and explore how administrative privileges are used to maintain system security.
 
 ## Understanding Users and Groups
 
 Linux is a multi-user operating system that allows multiple users to work on the same system while maintaining individual access rights.
 User accounts are identified by numerical User IDs (UIDs). Users can also belong to one or more groups, which are identified by Group IDs (GIDs).
-The root user is the administrative user of a Linux system and has extensive privileges to manage the operating system.
+The [root](https://github.com/CodeJou/glossary/blob/main/entries/R.md#root) user is the administrative user of a Linux system and has extensive privileges to manage the operating system.
 Regular user accounts have restricted privileges to protect the system against accidental or unauthorised modifications.
 
 ## Understanding File Ownership and Permissions
