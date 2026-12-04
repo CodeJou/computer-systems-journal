@@ -8,7 +8,7 @@ Understand the basics of [network](https://github.com/CodeJou/glossary/blob/main
 
 A computer requires a network interface to communicate with a network. This interface provides a connection between the operating system and the network.
 The Linux kernel provides support for network [hardware](https://github.com/CodeJou/glossary/blob/main/entries/H.md#hardware) through drivers.
-Network management tools allow users to establish connections, configure [IP addresses](https://github.com/CodeJou/glossary/blob/main/entries/I.md#ip-adress) and manage network settings.
+Network management tools allow users to establish connections, configure [IP addresses](https://github.com/CodeJou/glossary/blob/main/entries/I.md#ip-address) and manage network settings.
 A wireless network interface may be named `wlan0`, although interface names can vary depending on the system.
 
 ## Understanding iwd & NetworkManager
