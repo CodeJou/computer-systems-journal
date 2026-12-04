@@ -17,7 +17,7 @@ Examples of file systems include NTFS, FAT32, ext4 and Btrfs.
 
 ## Understanding Btrfs
 
-Btrfs **(B-tree File System)** is a modern file system for Linux based on the [Copy-on-Write](https://github.com/CodeJou/glossary/blob/main/entries/C.md#copy-on-write) principle.
+Btrfs **(B-tree File System)** is a modern file system for Linux based on the [Copy-on-Write](https://github.com/CodeJou/glossary/blob/main/entries/C.md#copy-on-write-cow) principle.
 Copy-on-Write means that modified data is written to a new storage location instead of directly overwriting the original data.
 The main features of Btrfs include:
 - Subvolumes: Logically separated areas within a file system.
