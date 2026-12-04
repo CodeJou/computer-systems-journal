@@ -20,7 +20,7 @@ through self-study, hands-on projects and technical experiments.
 
 **6.** Security & Recovery
 
-**7.** Electronics
+**7.** Language & Syntax
 
 ## Technical Glossary
 [Explore the Technical Glossary](https://github.com/CodeJou/glossary/blob/main/README.md)
