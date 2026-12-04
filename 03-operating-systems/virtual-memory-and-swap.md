@@ -5,7 +5,7 @@
 Understand the concept of virtual memory and the purpose of swap in Linux.
 
 ## Understanding Virtual Memory
-Virtual memory allowes processes to use their own virtual address space. The operating system manages the mapping between virtual addresses and physical memory *([RAM](https://github.com/CodeJou/glossary/blob/main/entries/R.md'ram))*.
+Virtual memory allowes processes to use their own virtual address space. The operating system manages the mapping between virtual addresses and physical memory *([RAM](https://github.com/CodeJou/glossary/blob/main/entries/R.md#ram))*.
 
 ## Understanding Swap
 
